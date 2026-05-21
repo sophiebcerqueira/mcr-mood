@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCR Mood</title>
+</head>
+<body>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>MCR Mood</h1>
+
+    <p class="descricao">
+      Escolha seu humor e descubra qual álbum do My Chemical Romance você deve escutar!
+    </p>
+
+    <div class="formulario">
+
+      <label for="humor">
+        Como você está se sentindo?
+      </label>
+
+      <select id="humor">
+
+        <option value="triste">
+          Triste
+        </option>
+
+        <option value="rebelde">
+          Rebelde
+        </option>
+
+        <option value="animado">
+          Animado
+        </option>
+
+        <option value="calmo">
+          Calmo
+        </option>
+
+      </select>
+
+      <button onclick="analisarHumor()">
+        Descobrir
+      </button>
+
+    </div>
+
+    <div class="resultado">
+
+      <img
+        id="imagem"
+        src="https://ligadoamusica.com.br/wp-content/uploads/2019/10/57247932-my_chemical_romance_black_parade-1.jpg"
+        alt="Resultado"
+      >
+
+      <h2 id="tituloResultado">
+        Seu resultado aparecerá aqui
+      </h2>
+
+      <p id="textoResultado">
+        Escolha um humor para começar.
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
